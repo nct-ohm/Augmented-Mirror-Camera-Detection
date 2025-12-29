@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+message Point3D {
+    float x = 1;
+    float y = 2;
+    float z = 3;
+}
+
+message Face {
+    Point3D center = 1;
+    float confidence = 2;
+
+    Point3D bbox_min = 3;
+    Point3D bbox_max = 4;
+}
+
+message Faces {
+    repeated Face faces = 1;
+}
